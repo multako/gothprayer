@@ -1,3 +1,3 @@
 ### i am gothprayer / tako
 
-yeezus.club
+this website is dead
